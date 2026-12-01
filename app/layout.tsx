@@ -3,13 +3,13 @@ import "./globals.css";
 import ScrollProgress from "@/components/effects/ScrollProgress";
 
 export const metadata: Metadata = {
-  title: "Sonu Kumar — Web Developer & Designer | Delhi, India",
+  title: "Sonu Kumar — Websites, Business Systems & AI Workflows | Delhi, India",
   description:
-    "I design and develop premium websites, Shopify stores, and custom web applications that help businesses look professional, build trust, and grow online.",
+    "I build high-quality websites and custom digital systems that help businesses operate smarter—from CRMs and dashboards to workflow automation, integrations, full-stack SaaS, and AI voice agents.",
   keywords: [
-    "web developer delhi", "shopify developer india", "freelance web developer",
-    "next.js developer", "react developer", "custom web applications",
-    "website design india", "ecommerce developer",
+    "web developer delhi", "custom crm development", "business workflow automation",
+    "next.js developer", "api integrations", "full-stack saas developer",
+    "ai voice agents", "ai receptionist", "custom dashboards",
   ],
   authors:   [{ name: "Sonu Kumar", url: "https://github.com/Code7x0" }],
   creator:   "Sonu Kumar",
@@ -18,13 +18,13 @@ export const metadata: Metadata = {
     type:        "website",
     locale:      "en_IN",
     siteName:    "Sonu Kumar — Portfolio",
-    title:       "Sonu Kumar — Premium Web Developer",
-    description: "Premium websites that turn visitors into customers. Web development, Shopify, and custom web applications.",
+    title:       "Sonu Kumar — Websites, Business Systems & AI Workflows",
+    description: "Websites, business systems, and AI-powered workflows—built to solve real problems.",
   },
   twitter: {
     card:        "summary_large_image",
-    title:       "Sonu Kumar — Premium Web Developer",
-    description: "Premium websites that turn visitors into customers. Based in Delhi, India.",
+    title:       "Sonu Kumar — Websites, Business Systems & AI Workflows",
+    description: "Websites, business systems, and AI-powered workflows—built to solve real problems.",
   },
   alternates: { canonical: "/" },
 };

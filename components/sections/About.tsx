@@ -12,9 +12,17 @@ const TECH_ICONS: Record<string, string> = {
   "React": "https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/react.svg",
   "TypeScript": "https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/typescript.svg",
   "Node.js": "https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/nodedotjs.svg",
-  "MongoDB": "https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/mongodb.svg",
+  "Golang": "https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/go.svg",
+  "Python": "https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/python.svg",
   "Tailwind CSS": "https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/tailwindcss.svg",
+  "PostgreSQL": "https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/postgresql.svg",
+  "MongoDB": "https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/mongodb.svg",
+  "Supabase": "https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/supabase.svg",
+  "Redis": "https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/redis.svg",
+  "AI / OpenAI": "https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/openai.svg",
+  "WordPress": "https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/wordpress.svg",
   "Shopify": "https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/shopify.svg",
+  "Stripe": "https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/stripe.svg",
   "Docker": "https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/docker.svg",
 };
 

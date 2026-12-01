@@ -5,8 +5,8 @@
 export const SITE_CONFIG = {
   name: "SONU KUMAR",
   heroName: "SONU KUMAR",
-  tagline: "Full Stack Developer",
-  descriptor: "Next.js • Shopify • WordPress • Custom Software",
+  tagline: "Full Stack Developer & Systems Builder",
+  descriptor: "Websites • CRMs & Dashboards • Automation • AI Voice Agents",
   email: "sk7436855@gmail.com",
   phone: "+91 8252167742",
   whatsapp: "https://wa.me/918252167742",
@@ -20,7 +20,7 @@ export const SITE_CONFIG = {
 export const HERO = {
   headline: "I turn business\nideas into\ndigital products.",
   subtext:
-    "From websites to custom software, I build digital products businesses rely on.",
+    "Websites, business systems, and AI-powered workflows—built to solve real problems.",
   cta_primary: "View My Work",
   cta_secondary: "Book a Call",
 };
@@ -28,7 +28,7 @@ export const HERO = {
 export const TRUST_BAR = {
   tagline: "Trusted by startups, growing brands, and ambitious founders.",
   stats: [
-    { label: "6+ Successful Projects Delivered" },
+    { label: "11+ Successful Projects Delivered" },
     { label: "Fast Delivery" },
     { label: "Mobile Optimized" },
     { label: "Custom Coded" },
@@ -40,20 +40,19 @@ export const ABOUT = {
   heading: "BUILT TO SHIP.",
   paragraphs: [
     "I'm Sonu.",
-    "A full-stack developer focused on turning ideas into real products.",
-    "Over the last few years I've built ecommerce stores, business websites, corporate platforms, and custom software for companies across different industries.",
-    "I enjoy working where technology meets business problems.",
-    "Sometimes that's a Shopify store. Sometimes it's a company website. Sometimes it's a custom system built from scratch.",
+    "I build high-quality websites and custom digital systems that help businesses operate smarter—from CRMs and dashboards to workflow automation, integrations, full-stack SaaS, and AI voice agents.",
+    "I enjoy working where technology meets real business bottlenecks—whether that's a high-converting website, a custom internal tool, an API integration, or an AI-powered workflow.",
     "The goal never changes: Build something useful. Build it properly. Ship it.",
   ],
 };
 
 export const EXPERTISE = [
-  "Full Stack Development",
-  "Ecommerce Development",
-  "Shopify Development",
-  "WordPress Development",
-  "Custom Web Applications",
+  "Website Design & Development",
+  "Custom CRMs & Dashboards",
+  "Business Workflow Automation",
+  "API & Third-Party Integrations",
+  "Full-Stack SaaS & Internal Tools",
+  "AI Voice Agents & Receptionists",
 ];
 
 export const TECH_STACK = [
@@ -61,9 +60,17 @@ export const TECH_STACK = [
   "React",
   "TypeScript",
   "Node.js",
-  "MongoDB",
+  "Golang",
+  "Python",
   "Tailwind CSS",
+  "PostgreSQL",
+  "MongoDB",
+  "Supabase",
+  "Redis",
+  "AI / OpenAI",
+  "WordPress",
   "Shopify",
+  "Stripe",
   "Docker",
 ];
 
@@ -159,6 +166,56 @@ export const PROJECTS = [
     image: "/projects/shukla-packaging.png",
     tags: ["Corporate", "B2B", "Branding"],
   },
+  {
+    id: "zeonai",
+    name: "ZeonAI",
+    industry: "Enterprise AI Platform",
+    description:
+      "Built a governed enterprise AI workspace platform that enables teams to deploy AI agents and query internal documents with citations and audit trails.",
+    url: "https://www.zeonai.com/",
+    image: "/projects/zeonai.png",
+    tags: ["AI", "SaaS", "Enterprise"],
+  },
+  {
+    id: "executive-forge",
+    name: "Executive Forge",
+    industry: "Personal Branding & Consulting",
+    description:
+      "Developed an executive personal branding and thought leadership platform helping founders and leaders build an authoritative LinkedIn presence.",
+    url: "https://executive-forge.vercel.app/",
+    image: "/projects/executive-forge.png",
+    tags: ["Agency", "Next.js", "Branding"],
+  },
+  {
+    id: "ascension-ritual",
+    name: "Ascension Ritual",
+    industry: "Lifestyle & Wellness Ecommerce",
+    description:
+      "Created an elevated ecommerce storefront for Ascension Ritual, combining editorial visuals with a streamlined product discovery and checkout experience.",
+    url: "https://ascensionritual.com/",
+    image: "/projects/ascension-ritual.png",
+    tags: ["Ecommerce", "Shopify", "UI/UX"],
+  },
+  {
+    id: "thru-clean-ct",
+    name: "Thru Clean CT",
+    industry: "Home & Exterior Services",
+    description:
+      "Built a conversion-focused service website for a Connecticut exterior cleaning business, highlighting house washing, window, and solar panel cleaning.",
+    url: "https://portfolio-beee.vercel.app/",
+    image: "/projects/thru-clean-ct.png",
+    tags: ["Corporate", "Next.js", "Conversion"],
+  },
+  {
+    id: "ovato-ai",
+    name: "OVATO.ai",
+    industry: "HR Tech & Recruiting",
+    description:
+      "Developed a modern product website for OVATO.ai by Talent Socio, showcasing a referral-led hiring platform built for fast-growing teams.",
+    url: "https://www.ovato.ai/",
+    image: "/projects/ovato-ai.png",
+    tags: ["AI", "SaaS", "Recruiting"],
+  },
 ];
 
 export const FAQ = [
@@ -192,7 +249,7 @@ export const FAQ = [
 export const CTA = {
   heading: "READY TO SHIP?",
   subtext:
-    "Whether you're launching a new business, improving an existing website, or building custom software, let's talk about what you're building.",
+    "Whether you need a new website, a custom CRM or internal tool, workflow automation, or an AI voice agent, let's talk about what you're building.",
   cta_primary: "Contact via WhatsApp",
   cta_secondary: "",
 };
